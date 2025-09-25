@@ -1,0 +1,177 @@
+{
+  "heading": "Estimating Products and Quotients",
+  "topics": [
+    {
+        "heading": "Estimating Products and Quotients",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Estimate the product: 87 × 46",
+    "options": [
+      { "text": "3900" },
+      { "text": "4000" },
+      { "text": "4100" },
+      { "text": "4200" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Estimate the product: 156 × 88",
+    "options": [
+      { "text": "13,000" },
+      { "text": "13,500" },
+      { "text": "14,000" },
+      { "text": "14,500" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Estimate the quotient: 1425 ÷ 49",
+    "options": [
+      { "text": "28" },
+      { "text": "29" },
+      { "text": "30" },
+      { "text": "31" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Estimate the quotient: 2340 ÷ 61",
+    "options": [
+      { "text": "35" },
+      { "text": "36" },
+      { "text": "37" },
+      { "text": "38" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Estimate the quotient: 1835 ÷ 92",
+    "options": [
+      { "text": "19" },
+      { "text": "20" },
+      { "text": "21" },
+      { "text": "22" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "A box has 24 pencils. There are 8 such boxes. Estimate the total pencils.<br><img width='40%' src='./assests/images/11.png'>",
+    "options": [
+      { "text": "200" },
+      { "text": "225" },
+      { "text": "150" },
+      { "text": "300" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "A bus carries 32 passengers. There are 11 buses. Estimate the total passengers.<br><img width='40%' src='./assests/images/12.png'>",
+    "options": [
+      { "text": "250" },
+      { "text": "300" },
+      { "text": "350" },
+      { "text": "400" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "A farmer packs 159 apples in each basket. He has 22 baskets. Estimate the total apples.<br><img width='40%' src='./assests/images/13.png'>",
+    "options": [
+      { "text": "3000" },
+      { "text": "3100" },
+      { "text": "3200" },
+      { "text": "3300" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "A class has 32 books on each shelf. There are 16 shelves. Estimate the total books.<br><img width='40%' src='./assests/images/14.png'>",
+    "options": [
+      { "text": "3500" },
+      { "text": "4000" },
+      { "text": "4500" },
+      { "text": "5000" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "A jar has 125 candies. 12 children share them equally. Estimate how many candies each child gets.<br><img width='40%' src='./assests/images/15.png'>",
+    "options": [
+      { "text": "9" },
+      { "text": "10" },
+      { "text": "11" },
+      { "text": "12" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "The rope is 330 cm long. It is cut into 26 equal parts. Estimate the length of each part.<br><img width='40%' src='./assests/images/16.png'>",
+    "options": [
+      { "text": "10 cm" },
+      { "text": "11 cm" },
+      { "text": "12 cm" },
+      { "text": "13 cm" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "A farmer harvested 302 watermelons. He sells them in groups of 16. Estimate how many groups.<br><img width='40%' src='./assests/images/17.png'>",
+    "options": [
+      { "text": "10" },
+      { "text": "15" },
+      { "text": "20" },
+      { "text": "22" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "The library has 1982 books. Each shelf holds 49 books. Estimate the number of shelves.<br><img width='40%' src='./assests/images/18.png'>",
+    "options": [
+      { "text": "38" },
+      { "text": "39" },
+      { "text": "40" },
+      { "text": "41" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": "A shop sells 321 oranges. They are packed in bags of 16. Estimate the number of bags.<br><img width='40%' src='./assests/images/19.png'>",
+    "options": [
+      { "text": "20" },
+      { "text": "22" },
+      { "text": "24" },
+      { "text": "26" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "A company prints 253 pages each hour. Estimate the total in 11 hours.<br><img width='40%' src='./assests/images/20.png'>",
+    "options": [
+      { "text": "2500" },
+      { "text": "2600" },
+      { "text": "2700" },
+      { "text": "2800" }
+    ],
+    "answer": 0
+  }
+]
+
+
+      }
+  ]
+}
